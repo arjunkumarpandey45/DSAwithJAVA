@@ -1,5 +1,5 @@
 
-public class HouseRobber1 {
+public class a_HouseRobber1 {
 
     public static int rob(int[] nums) {
         int n = nums.length;

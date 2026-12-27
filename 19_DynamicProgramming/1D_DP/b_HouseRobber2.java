@@ -1,5 +1,5 @@
 
-public class HouseRobber2 {
+public class b_HouseRobber2 {
 
     public static int robLinear(int[] nums, int s, int e) {
 
